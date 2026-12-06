@@ -8,7 +8,9 @@ const LETTERS = 'abcdefghijklmnoprstuwxyz';
  * @param {string} sentence 
  * @returns {bool}
  */
-export const isPangram = (sentence) => {
-  return LETTERS.split('').every(letterInAlphabet => sentence.toLowerCase().includes(letterInAlphabet))
-};
-
+export const isPangram = (sentence) =>
+  LETTERS
+    .split('')
+    .every(
+      letterInAlphabet => sentence.toLowerCase().includes(letterInAlphabet)
+    );

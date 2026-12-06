@@ -36,10 +36,9 @@ const scores = new Map([
  * @param {string} sentence
  * @returns {number}
  */
-export const score = (sentence) => {
-  let result = 0;
-  for (let letter of sentence.toLowerCase().split('')) {
-    result += scores.has(letter) ? scores.get(letter) : 0;
-  }
-  return result;
-};
+export const score = (sentence) =>
+  [...sentence.toLowerCase()]
+    .reduce(
+      (score, letter) => score + scores.get(letter),
+      0
+    );
