@@ -1,14 +1,7 @@
 /**
  * 
- * @param {Number} n
+ * @param {Number} year
  * @returns {Boolean} 
  */
-export const isLeap = (n) => {
-  if (n % 400 === 0) {
-    return true;
-  } else if (n % 100 === 0) {
-    return false;
-  } else {
-    return (n % 4 === 0);
-  }
-};
+export const isLeap = (year) =>
+  (year % 400 === 0) || (!(year % 100 === 0) && (year % 4 === 0));
